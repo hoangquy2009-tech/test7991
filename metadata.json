@@ -1,0 +1,8 @@
+{
+  "name": "Công cụ AI 4.2 TẠO ĐỀ THI, MA TRẬN, ĐẶC TẢ CHUẨN CV 7991",
+  "description": "Generate exam matrices, specifications, and tests from uploaded documents using Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

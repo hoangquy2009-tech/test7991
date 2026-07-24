@@ -25,6 +25,7 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: "20"
+          cache: "npm" # Tối ưu: Thêm cache để tăng tốc độ cài đặt packages
           
       - name: Install dependencies
         run: npm install
@@ -32,8 +33,8 @@ jobs:
       - name: Build
         run: npm run build
         env:
-          # Dòng này sẽ lấy API Key từ Bước 1 bạn đã cài để đưa vào web
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          # Đổi tiền tố (VITE_, REACT_APP_) tùy thuộc vào framework bạn đang dùng
+          VITE_GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
